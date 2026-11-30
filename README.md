@@ -4,8 +4,8 @@
 
 **Practice IT & AI interview questions out loud. Get graded like it's the real thing.**
 
-[![CI](https://github.com/OWNER/interviewcoach/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/interviewcoach/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/OWNER/interviewcoach/branch/main/graph/badge.svg)](https://codecov.io/gh/OWNER/interviewcoach)
+[![CI](https://github.com/beydakkk/InterviewCoach/actions/workflows/ci.yml/badge.svg)](https://github.com/beydakkk/InterviewCoach/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/gh/beydakkk/InterviewCoach/branch/main/graph/badge.svg)](https://codecov.io/gh/beydakkk/InterviewCoach)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 _Live demo and demo GIF arrive with v0.7.0._
@@ -51,7 +51,7 @@ Full design (ER diagram, API, pipeline sequence, decision log): [`docs/architect
 ## Run locally
 
 ```bash
-git clone https://github.com/OWNER/interviewcoach.git && cd interviewcoach
+git clone https://github.com/beydakkk/InterviewCoach.git && cd InterviewCoach
 docker compose up --build
 # → http://localhost:3000   ·   API docs: http://localhost:8000/api/v1/docs
 ```
